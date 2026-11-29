@@ -1,99 +1,59 @@
 
-<div align="center">
+<h2>🧑‍💻 Tech Stack</h2>
 
-# Hi, I'm Pavan Kumar 👋
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Software Developer | Python Developer | Exploring AI & Machine Learning
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Developer;Python+Developer;Building+Real+World+Applications;Exploring+AI+%26+Machine+Learning" />
-
-<p align="center">
-<a href="https://github.com/pavannkumar1000">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://react-portfolio-seven-xi-41.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/pavannkumar1000/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<h3>Languages</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
 </p>
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 💻 Passionate about software development and building practical applications.
-- 🐍 Interested in Python, backend development and full-stack technologies.
-- 🌐 Enjoy building web applications and working with databases.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Continuously learning and developing my technical skills.
-
----
-
-## 💻 Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,javascript&theme=dark" />
+<h3>Frontend</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40"/>
 </p>
 
-## 🌐 Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,reactnative,bootstrap,tailwind&theme=dark" />
+<h3>Backend</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40"/>
 </p>
 
-## ⚙️ Backend Development
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=django,flask&theme=dark" />
+<h3>Databases</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40"/>
 </p>
 
-## 🗄️ Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase&theme=dark" />
+<h3>AI & Data Science</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40"/>
 </p>
 
-## 📊 AI & Data Science
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" />
+<h3>Tools & Platforms</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40"/>
+<img src="https://img.icons8.com/color/48/google-colab.png" width="40"/>
 </p>
 
-## 🔧 Tools & Platforms
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,postman&theme=dark" />
-</p>
-
-<p align="center">
-<a href="https://colab.research.google.com/">
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
-</a>
-<a href="https://jupyter.org/">
-<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</a>
-</p>
-
----
-
-## 📈 GitHub Contributions
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pavannkumar1000&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### ✨ Build • Learn • Create • Repeat
-
-<img src="https://komarev.com/ghpvc/?username=pavannkumar1000&label=Profile+Views&color=blueviolet&style=flat" />
-
-</div>
+</td>
+</tr>
+</table>
